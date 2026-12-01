@@ -112,9 +112,9 @@ If you prefer to use Claude:
 
 <!-- MONKEY_STATS_START -->
 - **Generation**: 2
-- **Age**: 380 days
-- **Mutations**: 201
-- **Rarity Score**: 53.3/100
+- **Age**: 381 days
+- **Mutations**: 202
+- **Rarity Score**: 45.0/100
 <!-- MONKEY_STATS_END -->
 
 ## Family Tree

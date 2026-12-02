@@ -6095,6 +6095,22 @@
         "special": "energy"
       },
       "story": "Your monkey evolved! Changes: pattern: quantum \u2192 nebula"
+    },
+    {
+      "timestamp": "2026-12-02T21:14:11.226706",
+      "dna_hash": "eb90a2319500c687",
+      "generation": 2,
+      "mutation_count": 203,
+      "rarity_score": 45.0,
+      "traits": {
+        "body_color": "galaxy",
+        "face_expression": "sleepy",
+        "accessory": "horns",
+        "pattern": "nebula",
+        "background": "sunset",
+        "special": "energy"
+      },
+      "story": "Your monkey evolved! Changes: face_expression: neutral \u2192 sleepy"
     }
   ]
 }

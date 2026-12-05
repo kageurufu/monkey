@@ -112,7 +112,7 @@ If you prefer to use Claude:
 
 <!-- MONKEY_STATS_START -->
 - **Generation**: 2
-- **Age**: 383 days
+- **Age**: 384 days
 - **Mutations**: 203
 - **Rarity Score**: 45.0/100
 <!-- MONKEY_STATS_END -->

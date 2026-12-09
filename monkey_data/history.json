@@ -6191,6 +6191,22 @@
         "special": "energy"
       },
       "story": "Your monkey evolved! Changes: face_expression: sleepy \u2192 curious"
+    },
+    {
+      "timestamp": "2026-12-09T10:55:46.613254",
+      "dna_hash": "7d2c9e9e45bfc608",
+      "generation": 2,
+      "mutation_count": 207,
+      "rarity_score": 45.0,
+      "traits": {
+        "body_color": "holographic",
+        "face_expression": "curious",
+        "accessory": "wizard_hat",
+        "pattern": "nebula",
+        "background": "sunset",
+        "special": "energy"
+      },
+      "story": "Your monkey rested today. No visible changes."
     }
   ]
 }

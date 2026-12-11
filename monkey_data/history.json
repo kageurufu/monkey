@@ -6223,6 +6223,22 @@
         "special": "energy"
       },
       "story": "Your monkey rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-11T14:43:36.866941",
+      "dna_hash": "6a99d6eeeba37d7d",
+      "generation": 2,
+      "mutation_count": 209,
+      "rarity_score": 45.0,
+      "traits": {
+        "body_color": "galaxy",
+        "face_expression": "curious",
+        "accessory": "wizard_hat",
+        "pattern": "flames",
+        "background": "sunset",
+        "special": "energy"
+      },
+      "story": "Your monkey evolved! Changes: body_color: holographic \u2192 galaxy, pattern: nebula \u2192 flames"
     }
   ]
 }

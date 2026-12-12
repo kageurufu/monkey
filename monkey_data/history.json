@@ -6239,6 +6239,22 @@
         "special": "energy"
       },
       "story": "Your monkey evolved! Changes: body_color: holographic \u2192 galaxy, pattern: nebula \u2192 flames"
+    },
+    {
+      "timestamp": "2026-12-12T14:31:44.695823",
+      "dna_hash": "ec4cef02c38115b8",
+      "generation": 2,
+      "mutation_count": 211,
+      "rarity_score": 46.666666666666664,
+      "traits": {
+        "body_color": "galaxy",
+        "face_expression": "wise",
+        "accessory": "wizard_hat",
+        "pattern": "flames",
+        "background": "sunset",
+        "special": "energy"
+      },
+      "story": "Your monkey evolved! Changes: face_expression: curious \u2192 wise"
     }
   ]
 }

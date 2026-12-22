@@ -6399,6 +6399,22 @@
         "special": "mythical"
       },
       "story": "Your monkey rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-22T06:23:44.297226",
+      "dna_hash": "d689c7384d8478e0",
+      "generation": 2,
+      "mutation_count": 223,
+      "rarity_score": 48.333333333333336,
+      "traits": {
+        "body_color": "galaxy",
+        "face_expression": "curious",
+        "accessory": "wizard_hat",
+        "pattern": "stars",
+        "background": "blue_sky",
+        "special": "mythical"
+      },
+      "story": "Your monkey evolved! Changes: face_expression: happy \u2192 curious"
     }
   ]
 }

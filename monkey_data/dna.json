@@ -1,14 +1,14 @@
 {
   "generation": 2,
   "parent_id": "853a2d944a0cdb2d",
-  "dna_hash": "ab12a0ba4706a88a",
-  "mutation_count": 224,
+  "dna_hash": "bb50874ac120c7ac",
+  "mutation_count": 225,
   "birth_timestamp": 420687,
   "traits": {
     "body_color": {
-      "value": "galaxy",
+      "value": "holographic",
       "rarity": "legendary",
-      "gene_sequence": "164c6b39"
+      "gene_sequence": "56baee19"
     },
     "face_expression": {
       "value": "curious",

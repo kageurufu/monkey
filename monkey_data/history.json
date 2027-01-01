@@ -6559,6 +6559,22 @@
         "special": "transcendent"
       },
       "story": "Your monkey evolved! Changes: body_color: galaxy \u2192 holographic"
+    },
+    {
+      "timestamp": "2027-01-01T06:22:29.616581",
+      "dna_hash": "bb50874ac120c7ac",
+      "generation": 2,
+      "mutation_count": 225,
+      "rarity_score": 48.333333333333336,
+      "traits": {
+        "body_color": "holographic",
+        "face_expression": "curious",
+        "accessory": "wizard_hat",
+        "pattern": "stars",
+        "background": "blue_sky",
+        "special": "transcendent"
+      },
+      "story": "Your monkey rested today. No visible changes."
     }
   ]
 }
